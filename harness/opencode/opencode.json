@@ -62,6 +62,20 @@
             "context": 65536,
             "output": 16384
           }
+        },
+        "flint-v1.1-UD-Q4_K_XL": {
+          "name": "Flint v1.1",
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
+        },
+        "MiniCPM5-15B-A2.5B-Q4_K_M": {
+          "name": "MiniCPM5 15B-A2.5B",
+          "limit": {
+            "context": 65536,
+            "output": 16384
+          }
         }
       }
     }

@@ -201,6 +201,66 @@
     "off"
    ],
    "llama_cpp": "b13023 or later (Qwen4 support: ggml-org/llama.cpp#33626)"
+  },
+  "flint": {
+   "id": "flint-v1.1-UD-Q4_K_XL",
+   "provider": "llamabench",
+   "file": "flint-v1.1-UD-Q4_K_XL.gguf",
+   "source": "hf:unsloth/flint-v1.1-GGUF@3a53d35c54c9cc25c24d535df4d262e10ab04b33",
+   "bytes": 25105479424,
+   "sha256": "22053cd4ac82aeb5b2cef4254e0d729635e0e9741796633788fbb9a06e577d59",
+   "quant": "UD-Q4_K_XL (Unsloth dynamic)",
+   "arch": "MoE 39.8B, 2.5B active; Recursive's coding-agent model (RecursiveSI/flint-v1.1), released 2026-12-01",
+   "sampling": "temp 1.0, top-p 0.95, top-k 20, min-p 0 (Recursive's recommended settings); reasoning on, chat template bundled with the GGUF",
+   "sampling_source": "https://huggingface.co/RecursiveSI/flint-v1.1 and https://unsloth.ai/docs/models/flint",
+   "server": [
+    "--ctx-size",
+    "81920",
+    "--temp",
+    "1.0",
+    "--top-p",
+    "0.95",
+    "--top-k",
+    "20",
+    "--min-p",
+    "0.0",
+    "--cache-ram",
+    "1024",
+    "--ctx-checkpoints",
+    "8",
+    "--parallel",
+    "1"
+   ],
+   "llama_cpp": "b13023 (any build with the flint architecture)"
+  },
+  "minicpm5": {
+   "id": "MiniCPM5-15B-A2.5B-Q4_K_M",
+   "provider": "llamabench",
+   "file": "MiniCPM5-15B-A2.5B-Q4_K_M.gguf",
+   "source": "hf:openbmb/MiniCPM5-15B-A2.5B-GGUF@9f0e57b2c67d789c4d746ea10090653fa37886c9",
+   "bytes": 9115883936,
+   "sha256": "658e7b698a9ad0a7bd061b9a676a48c5c6acc0cf8bb98e327d6b3c8b306cf523",
+   "quant": "Q4_K_M (openbmb's official GGUF)",
+   "arch": "MoE 15B, 2.5B active; OpenBMB's on-device agent model, released 2026-12-03",
+   "sampling": "temp 1.0, top-p 0.95, min-p 0 (model card, general tasks, thinking mode); top-k not given by the card, llama.cpp default 40; thinking on",
+   "sampling_source": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+   "server": [
+    "--ctx-size",
+    "81920",
+    "--temp",
+    "1.0",
+    "--top-p",
+    "0.95",
+    "--min-p",
+    "0.0",
+    "--cache-ram",
+    "1024",
+    "--ctx-checkpoints",
+    "8",
+    "--parallel",
+    "1"
+   ],
+   "llama_cpp": "b13023 (any build with the minicpm5_moe architecture)"
   }
  }
 }
