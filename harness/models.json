@@ -292,6 +292,21 @@
     "1"
    ],
    "llama_cpp": "b13023 (any build with the flint architecture)"
+  },
+  "inkling": {
+   "id": "Inkling-2-Mini-UD-Q4_K_M",
+   "provider": "splash",
+   "file": "Inkling-2-Mini-UD-Q4_K_M.gguf",
+   "bytes": 16610544608,
+   "sha256": "78fcedcf93c5d1bfe83e225513b71392bb52259be0eaa5f8899c856a2e5834ae",
+   "draft": "hf:incoai/Inkling-2-Mini-DFlash2",
+   "quant": "UD-Q4_K_M (Unsloth dynamic)",
+   "arch": "Thinking Machines Inkling-2-Mini, ~26B total, MoE with looped layers; on Splash 1.7.6 with the DFlash2 draft",
+   "sampling": "Splash's default for the family (the model's published sampling); reasoning_effort medium forced",
+   "server": [
+    "--reasoning-effort",
+    "medium"
+   ]
   }
  }
 }

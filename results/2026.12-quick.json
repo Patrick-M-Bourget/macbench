@@ -325,6 +325,106 @@
    "peakGb": 24.29
   },
   {
+   "model": "flint3",
+   "name": "Flint v1.1, 3-bit",
+   "kind": "local",
+   "config": "Q3_K_XL \u00b7 llama.cpp b13023",
+   "params": "39.8B MoE, 2.5B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.6
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.8
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.8
+     }
+    ]
+   },
+   "passed": 4,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 1.0,
+   "lo": 0.5100999795960008,
+   "hi": 1,
+   "medianMinutes": 7.7,
+   "totalMinutes": 29,
+   "minutesPerSolved": 7.3,
+   "medianToolCalls": 27,
+   "peakGb": 20.46
+  },
+  {
+   "model": "flint",
+   "name": "Flint v1.1",
+   "kind": "local",
+   "config": "Q4_K_XL \u00b7 llama.cpp b13023",
+   "params": "39.8B MoE, 2.5B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.9
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     }
+    ]
+   },
+   "passed": 4,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 1.0,
+   "lo": 0.5100999795960008,
+   "hi": 1,
+   "medianMinutes": 9.9,
+   "totalMinutes": 32,
+   "minutesPerSolved": 7.9,
+   "medianToolCalls": 30,
+   "peakGb": 26.0
+  },
+  {
    "model": "kat",
    "name": "KAT-Coder V2.5",
    "kind": "local",
@@ -1354,6 +1454,11 @@
       "pass": true,
       "capped": false,
       "minutes": 1.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
      }
     ],
     "arcade-fix-fruit-on-snake": [
@@ -1361,6 +1466,11 @@
       "pass": true,
       "capped": false,
       "minutes": 5.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.3
      }
     ],
     "arcade-fix-pulse-recharge": [
@@ -1368,6 +1478,11 @@
       "pass": true,
       "capped": false,
       "minutes": 5.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.8
      }
     ],
     "arcade-refactor-math-module": [
@@ -1375,6 +1490,11 @@
       "pass": true,
       "capped": false,
       "minutes": 1.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
      }
     ],
     "ledger-feature-api-amount-filter": [
@@ -1382,6 +1502,11 @@
       "pass": true,
       "capped": false,
       "minutes": 5.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.8
      }
     ],
     "ledger-feature-rule-test": [
@@ -1389,6 +1514,11 @@
       "pass": true,
       "capped": false,
       "minutes": 4.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.5
      }
     ],
     "ledger-fix-long-trend": [
@@ -1396,6 +1526,11 @@
       "pass": true,
       "capped": false,
       "minutes": 2.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.7
      }
     ],
     "ledger-fix-rename-count": [
@@ -1403,11 +1538,21 @@
       "pass": true,
       "capped": false,
       "minutes": 2.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
      }
     ],
     "ledger-refactor-tables": [
      {
       "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     },
+     {
+      "pass": false,
       "capped": true,
       "minutes": 10.0
      }
@@ -1417,6 +1562,11 @@
       "pass": true,
       "capped": true,
       "minutes": 10.0
+     },
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
      }
     ],
     "pantry-feature-hide-ticked": [
@@ -1424,6 +1574,11 @@
       "pass": false,
       "capped": true,
       "minutes": 10.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.2
      }
     ],
     "pantry-feature-sort-recipes": [
@@ -1431,6 +1586,11 @@
       "pass": true,
       "capped": false,
       "minutes": 5.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
      }
     ],
     "pantry-fix-aisle-order": [
@@ -1438,6 +1598,11 @@
       "pass": false,
       "capped": false,
       "minutes": 4.1
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 8.0
      }
     ],
     "pantry-fix-edit-duplicates": [
@@ -1445,6 +1610,11 @@
       "pass": true,
       "capped": false,
       "minutes": 2.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.1
      }
     ],
     "pantry-refactor-format-module": [
@@ -1452,6 +1622,11 @@
       "pass": true,
       "capped": false,
       "minutes": 2.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.2
      }
     ],
     "pantry-test-search-edge-cases": [
@@ -1459,20 +1634,25 @@
       "pass": true,
       "capped": false,
       "minutes": 1.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
      }
     ]
    },
-   "passed": 14,
-   "attempts": 16,
-   "runs": 1,
-   "rate": 0.875,
-   "lo": 0.6397666856325173,
-   "hi": 0.9650232506629428,
+   "passed": 27,
+   "attempts": 32,
+   "runs": 2,
+   "rate": 0.84375,
+   "lo": 0.6824550744643347,
+   "hi": 0.9313568089337279,
    "medianMinutes": 4.2,
-   "totalMinutes": 76,
-   "minutesPerSolved": 5.4,
-   "medianToolCalls": 18,
-   "peakGb": 4.3
+   "totalMinutes": 159,
+   "minutesPerSolved": 5.9,
+   "medianToolCalls": 20,
+   "peakGb": 24.22
   },
   {
    "model": "qwen36splash",
@@ -1767,6 +1947,312 @@
    "minutesPerSolved": 2.0,
    "medianToolCalls": 19,
    "peakGb": 23.0
+  },
+  {
+   "model": "qwen4",
+   "name": "Qwen4 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 llama.cpp b13023",
+   "params": "35B MoE, 3B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.6
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.2
+     }
+    ]
+   },
+   "passed": 3,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.75,
+   "lo": 0.3006360524426366,
+   "hi": 0.9544139373553637,
+   "medianMinutes": 5.1,
+   "totalMinutes": 22,
+   "minutesPerSolved": 7.5,
+   "medianToolCalls": 14,
+   "peakGb": 24.87
+  },
+  {
+   "model": "flint3",
+   "name": "Flint v1.1, 3-bit",
+   "kind": "local",
+   "config": "Q3_K_XL \u00b7 llama.cpp b13023",
+   "params": "39.8B MoE, 2.5B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.8
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.0
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     }
+    ]
+   },
+   "passed": 3,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.75,
+   "lo": 0.3006360524426366,
+   "hi": 0.9544139373553637,
+   "medianMinutes": 6.4,
+   "totalMinutes": 25,
+   "minutesPerSolved": 8.4,
+   "medianToolCalls": 20,
+   "peakGb": 21.0
+  },
+  {
+   "model": "flint",
+   "name": "Flint v1.1",
+   "kind": "local",
+   "config": "Q4_K_XL \u00b7 llama.cpp b13023",
+   "params": "39.8B MoE, 2.5B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.1
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.3
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ]
+   },
+   "passed": 3,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.75,
+   "lo": 0.3006360524426366,
+   "hi": 0.9544139373553637,
+   "medianMinutes": 7.2,
+   "totalMinutes": 27,
+   "minutesPerSolved": 9.0,
+   "medianToolCalls": 21,
+   "peakGb": 26.0
+  },
+  {
+   "model": "minicpm5",
+   "name": "MiniCPM5 15B-A2.5B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 llama.cpp b13023",
+   "params": "15B MoE, 2.5B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.9
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.3
+     }
+    ],
+    "ledger-feature-api-amount-filter": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.2
+     }
+    ],
+    "ledger-feature-rule-test": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "ledger-fix-long-trend": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.7
+     }
+    ],
+    "ledger-fix-rename-count": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.2
+     }
+    ],
+    "ledger-refactor-tables": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 8.7
+     }
+    ],
+    "ledger-test-money-formats": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.3
+     }
+    ],
+    "pantry-feature-hide-ticked": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "pantry-feature-sort-recipes": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ]
+   },
+   "passed": 8,
+   "attempts": 12,
+   "runs": 1,
+   "rate": 0.6666666666666666,
+   "lo": 0.3906175873976139,
+   "hi": 0.8618821601026385,
+   "medianMinutes": 5.5,
+   "totalMinutes": 74,
+   "minutesPerSolved": 9.2,
+   "medianToolCalls": 33,
+   "peakGb": 12.0
+  },
+  {
+   "model": "minicpm5",
+   "name": "MiniCPM5 15B-A2.5B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 llama.cpp b13023",
+   "params": "15B MoE, 2.5B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.0
+     }
+    ]
+   },
+   "passed": 2,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.5,
+   "lo": 0.15003570882017148,
+   "hi": 0.8499642911798285,
+   "medianMinutes": 10.0,
+   "totalMinutes": 35,
+   "minutesPerSolved": 17.5,
+   "medianToolCalls": 36,
+   "peakGb": 11.0
   }
  ]
 }
