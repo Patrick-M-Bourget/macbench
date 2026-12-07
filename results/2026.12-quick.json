@@ -425,6 +425,274 @@
    "peakGb": 26.0
   },
   {
+   "model": "inkling",
+   "name": "Inkling 2 Mini",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "~26B MoE",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "ledger-feature-api-amount-filter": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "ledger-feature-rule-test": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "ledger-fix-long-trend": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "ledger-fix-rename-count": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "ledger-refactor-tables": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.6
+     }
+    ],
+    "ledger-test-money-formats": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     }
+    ],
+    "pantry-feature-hide-ticked": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "pantry-feature-sort-recipes": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "pantry-fix-aisle-order": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "pantry-fix-edit-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "pantry-refactor-format-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-test-search-edge-cases": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ]
+   },
+   "passed": 15,
+   "attempts": 16,
+   "runs": 1,
+   "rate": 0.9375,
+   "lo": 0.7167073163197013,
+   "hi": 0.9888809426916687,
+   "medianMinutes": 1.2,
+   "totalMinutes": 20,
+   "minutesPerSolved": 1.3,
+   "medianToolCalls": 11,
+   "peakGb": 23.0
+  },
+  {
+   "model": "inkling",
+   "name": "Inkling 2 Mini",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "~26B MoE",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "ledger-feature-api-amount-filter": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "ledger-feature-rule-test": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "ledger-fix-long-trend": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "ledger-fix-rename-count": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "ledger-refactor-tables": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "ledger-test-money-formats": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "pantry-feature-hide-ticked": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "pantry-feature-sort-recipes": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.6
+     }
+    ],
+    "pantry-fix-aisle-order": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.3
+     }
+    ],
+    "pantry-fix-edit-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "pantry-refactor-format-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "pantry-test-search-edge-cases": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     }
+    ]
+   },
+   "passed": 15,
+   "attempts": 16,
+   "runs": 1,
+   "rate": 0.9375,
+   "lo": 0.7167073163197013,
+   "hi": 0.9888809426916687,
+   "medianMinutes": 1.2,
+   "totalMinutes": 20,
+   "minutesPerSolved": 1.4,
+   "medianToolCalls": 14,
+   "peakGb": 23.0
+  },
+  {
    "model": "kat",
    "name": "KAT-Coder V2.5",
    "kind": "local",
