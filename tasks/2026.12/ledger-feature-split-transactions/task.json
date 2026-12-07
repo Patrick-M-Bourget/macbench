@@ -1,0 +1,3 @@
+{"id": "ledger-feature-split-transactions", "project": "ledger", "track": "feature", "size": "medium", "cap_min": 30,
+ "title": "Split one transaction across several categories (CLI, API, reports)",
+ "hidden_tests": ["tests/test_hidden_splits.py"], "capture": null}

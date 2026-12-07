@@ -1,0 +1,4 @@
+{"id": "ledger-refactor-tables", "project": "ledger", "track": "refactor", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "One table helper instead of two: move it to ledger/tables.py",
+ "hidden_tests": ["tests/test_hidden_tables.py"], "capture": null}

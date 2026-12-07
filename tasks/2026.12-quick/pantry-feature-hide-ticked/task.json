@@ -1,0 +1,4 @@
+{"id": "pantry-feature-hide-ticked", "project": "pantry", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Shopping list: a switch to hide what you've already ticked",
+ "hidden_tests": ["e2e/hideTicked.bench.spec.ts"], "capture": null}

@@ -1,0 +1,833 @@
+{
+ "set": "2026.12-quick2",
+ "machine": "Apple M6 Mac, 32 GB unified memory",
+ "capMinutes": 10,
+ "tasks": [
+  {
+   "id": "arcade-explain-rules",
+   "project": "arcade",
+   "track": "explain",
+   "size": "small",
+   "title": "Answer the how-to-play page's questions about Coil, Brickfall and Drift rules",
+   "cap_min": 10
+  },
+  {
+   "id": "arcade-feature-won-runs",
+   "project": "arcade",
+   "track": "feature",
+   "size": "small",
+   "title": "High-score tables mark the runs that were won with a star",
+   "cap_min": 10
+  },
+  {
+   "id": "arcade-fix-drift-seed",
+   "project": "arcade",
+   "track": "fix",
+   "size": "small",
+   "title": "Drift: the same ?seed= link gives different rock fields on different machines",
+   "cap_min": 10
+  },
+  {
+   "id": "ledger-explain-faq",
+   "project": "ledger",
+   "track": "explain",
+   "size": "small",
+   "title": "Answer support's questions about how Ledger handles payees, amounts, imports, rules and reports",
+   "cap_min": 10
+  },
+  {
+   "id": "ledger-feature-running-balance",
+   "project": "ledger",
+   "track": "feature",
+   "size": "small",
+   "title": "A running balance column when listing one account's transactions",
+   "cap_min": 10
+  },
+  {
+   "id": "ledger-fix-budget-case",
+   "project": "ledger",
+   "track": "fix",
+   "size": "small",
+   "title": "Setting a budget again with different capitals adds a second budget",
+   "cap_min": 10
+  },
+  {
+   "id": "ledger-fix-date-crash",
+   "project": "ledger",
+   "track": "fix",
+   "size": "small",
+   "title": "Report and tx list crash for one month with 'Invalid isoformat string'",
+   "cap_min": 10
+  },
+  {
+   "id": "pantry-feature-recipe-source",
+   "project": "pantry",
+   "track": "feature",
+   "size": "small",
+   "title": "Recipes get an optional Source (a book or a web address)",
+   "cap_min": 10
+  },
+  {
+   "id": "pantry-fix-ounce-crash",
+   "project": "pantry",
+   "track": "fix",
+   "size": "small",
+   "title": "Shopping list page goes blank: \"Cannot convert oz to cup\"",
+   "cap_min": 10
+  },
+  {
+   "id": "pantry-fix-ticks-reset",
+   "project": "pantry",
+   "track": "fix",
+   "size": "small",
+   "title": "Shopping list: ticked items come back unticked",
+   "cap_min": 10
+  }
+ ],
+ "entries": [
+  {
+   "model": "haiku",
+   "name": "Claude Haiku 5.5",
+   "kind": "cloud",
+   "config": "Anthropic API",
+   "params": "\u2013",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ]
+   },
+   "passed": 10,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 1.0,
+   "lo": 0.7224598312333834,
+   "hi": 1,
+   "medianMinutes": 0.9,
+   "totalMinutes": 8,
+   "minutesPerSolved": 0.8,
+   "medianToolCalls": 21,
+   "peakGb": null
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "check",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.1
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.0
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.8
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.2
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.5
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.4
+     }
+    ]
+   },
+   "passed": 9,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.9,
+   "lo": 0.5958436145024278,
+   "hi": 0.9821242504842788,
+   "medianMinutes": 2.9,
+   "totalMinutes": 33,
+   "minutesPerSolved": 3.6,
+   "medianToolCalls": 55,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "check",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.8
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.4
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.0
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.7
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.6
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     }
+    ]
+   },
+   "passed": 8,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.8,
+   "lo": 0.49015684672072335,
+   "hi": 0.9433190520193067,
+   "medianMinutes": 2.3,
+   "totalMinutes": 28,
+   "minutesPerSolved": 3.6,
+   "medianToolCalls": 30,
+   "peakGb": 23.0
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "prompt",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.6
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.4
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ]
+   },
+   "passed": 7,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.7,
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "medianMinutes": 1.8,
+   "totalMinutes": 19,
+   "minutesPerSolved": 2.7,
+   "medianToolCalls": 36,
+   "peakGb": 23.0
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.9
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.0
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.2
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.7
+     }
+    ]
+   },
+   "passed": 7,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.7,
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "medianMinutes": 2.4,
+   "totalMinutes": 23,
+   "minutesPerSolved": 3.3,
+   "medianToolCalls": 46,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "prompt",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.3
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.7
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.3
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.0
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 2.1
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ]
+   },
+   "passed": 7,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.7,
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "medianMinutes": 2.3,
+   "totalMinutes": 31,
+   "minutesPerSolved": 4.5,
+   "medianToolCalls": 39,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.9
+     }
+    ],
+    "ledger-feature-running-balance": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.3
+     }
+    ],
+    "ledger-fix-budget-case": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "ledger-fix-date-crash": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "pantry-feature-recipe-source": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.1
+     }
+    ],
+    "pantry-fix-ounce-crash": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "pantry-fix-ticks-reset": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.8
+     }
+    ]
+   },
+   "passed": 6,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.6,
+   "lo": 0.3126695474501864,
+   "hi": 0.8318224187964902,
+   "medianMinutes": 1.9,
+   "totalMinutes": 30,
+   "minutesPerSolved": 5.0,
+   "medianToolCalls": 30,
+   "peakGb": 23.0
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "review",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 4.7
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.3
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ]
+   },
+   "passed": 2,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.5,
+   "lo": 0.15003570882017148,
+   "hi": 0.8499642911798285,
+   "medianMinutes": 7.3,
+   "totalMinutes": 29,
+   "minutesPerSolved": 14.5,
+   "medianToolCalls": 40,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "review",
+   "results": {
+    "arcade-explain-rules": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 4.0
+     }
+    ],
+    "arcade-feature-won-runs": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "arcade-fix-drift-seed": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "ledger-explain-faq": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ]
+   },
+   "passed": 1,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 0.25,
+   "lo": 0.045586062644636216,
+   "hi": 0.6993639475573634,
+   "medianMinutes": 10.0,
+   "totalMinutes": 34,
+   "minutesPerSolved": 34.1,
+   "medianToolCalls": 58,
+   "peakGb": 23.0
+  }
+ ]
+}

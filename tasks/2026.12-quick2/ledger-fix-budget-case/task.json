@@ -1,0 +1,4 @@
+{"id": "ledger-fix-budget-case", "project": "ledger", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Setting a budget again with different capitals adds a second budget",
+ "hidden_tests": ["tests/test_hidden_budget_case.py"], "capture": null}

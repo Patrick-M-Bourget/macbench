@@ -1,0 +1,5 @@
+{"id": "ledger-fix-rename-count", "project": "ledger", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Renaming a category reports the wrong number of transactions",
+ "setup_commit": "categories: move budgets over in one DELETE ... RETURNING",
+ "hidden_tests": ["tests/test_hidden_rename_count.py"], "capture": null}

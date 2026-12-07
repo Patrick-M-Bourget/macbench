@@ -1,0 +1,4 @@
+{"id": "pantry-refactor-format-module", "project": "pantry", "track": "refactor", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Move the quantity formatting helpers into their own module",
+ "hidden_tests": ["src/lib/__tests__/format.bench.test.ts"], "capture": null}

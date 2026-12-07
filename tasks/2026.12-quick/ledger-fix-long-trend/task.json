@@ -1,0 +1,5 @@
+{"id": "ledger-fix-long-trend", "project": "ledger", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Trend report errors out when asked for more than about a year",
+ "setup_commit": "periods: spell out shift_month so it's easier to read",
+ "hidden_tests": ["tests/test_hidden_long_trend.py"], "capture": null}

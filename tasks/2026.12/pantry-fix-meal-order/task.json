@@ -1,0 +1,1 @@
+{"id": "pantry-fix-meal-order", "project": "pantry", "track": "fix", "size": "medium", "cap_min": 30, "base": "set-2026.12-b", "title": "Reordering meals in the planner: arrows that do nothing, meals added in the wrong place", "hidden_tests": ["e2e/meal-order.bench.spec.ts"], "capture": null, "wave": 2}

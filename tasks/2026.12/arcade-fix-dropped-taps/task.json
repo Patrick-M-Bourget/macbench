@@ -1,0 +1,1 @@
+{"id": "arcade-fix-dropped-taps", "project": "arcade", "track": "fix", "size": "medium", "cap_min": 30, "title": "Key presses lost or doubled depending on the screen's refresh rate", "setup_commit": "Host: sample input once per animation frame", "hidden_tests": ["src/engine/__tests__/input-timing.bench.test.ts"], "capture": null, "wave": 2}

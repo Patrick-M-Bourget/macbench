@@ -1,0 +1,5 @@
+{"id": "ledger-test-money-formats", "project": "ledger", "track": "test", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Make the parked amount-format tests pass (DR/CR suffixes, unicode minus)",
+ "setup_commit": "money: tests for DR/CR suffixes and unicode minus (not handled yet)",
+ "hidden_tests": ["tests/test_hidden_money_formats.py"], "capture": null}

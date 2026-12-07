@@ -1,0 +1,4 @@
+{"id": "pantry-fix-sunday-evening", "project": "pantry", "track": "fix", "size": "medium", "cap_min": 30,
+ "title": "Planner jumps to next week on Sunday evenings",
+ "setup_commit": "Add a clock module so tests and pages share one idea of 'now'",
+ "hidden_tests": ["e2e/today.bench.spec.ts"], "capture": null}

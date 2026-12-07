@@ -1,0 +1,5 @@
+{"id": "pantry-fix-ticks-reset", "project": "pantry", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Shopping list: ticked items come back unticked",
+ "setup_commit": "Shopping list: big amounts in kg and litres",
+ "hidden_tests": ["src/lib/__tests__/ticks.bench.test.tsx"], "capture": null}

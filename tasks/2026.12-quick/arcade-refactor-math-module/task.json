@@ -1,0 +1,4 @@
+{"id": "arcade-refactor-math-module", "project": "arcade", "track": "refactor", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "Move clamp and lerp out of the collision module into engine/math.ts",
+ "hidden_tests": ["src/engine/__tests__/math.bench.test.ts"], "capture": null}

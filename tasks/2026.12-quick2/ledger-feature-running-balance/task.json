@@ -1,0 +1,4 @@
+{"id": "ledger-feature-running-balance", "project": "ledger", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "A running balance column when listing one account's transactions",
+ "hidden_tests": ["tests/test_hidden_running_balance.py"], "capture": null}

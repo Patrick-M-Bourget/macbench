@@ -1,0 +1,5 @@
+{"id": "ledger-fix-date-crash", "project": "ledger", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Report and tx list crash for one month with 'Invalid isoformat string'",
+ "setup_commit": "tx date: move a transaction to the day it really happened",
+ "hidden_tests": ["tests/test_hidden_date_crash.py"], "capture": null}

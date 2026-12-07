@@ -1,0 +1,1 @@
+{"id": "ledger-feature-multi-currency", "project": "ledger", "track": "feature", "size": "large", "cap_min": 30, "base": "set-2026.12-b", "title": "Accounts in several currencies: stored exchange rates, reports in a home currency", "hidden_tests": ["tests/test_hidden_fx.py"], "capture": null, "wave": 2}

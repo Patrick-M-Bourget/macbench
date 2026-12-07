@@ -1,0 +1,1555 @@
+{
+ "set": "2026.12",
+ "machine": "Apple M6 Mac, 32 GB unified memory",
+ "capMinutes": 60,
+ "tasks": [
+  {
+   "id": "arcade-build-orchard",
+   "project": "arcade",
+   "track": "build",
+   "size": "large",
+   "title": "Build a new game on the engine: Orchard, catch the apples and dodge the wasps",
+   "cap_min": 45
+  },
+  {
+   "id": "arcade-feature-pause",
+   "project": "arcade",
+   "track": "feature",
+   "size": "medium",
+   "title": "A pause menu for every game: resume, restart, quit",
+   "cap_min": 30
+  },
+  {
+   "id": "arcade-feature-powerups",
+   "project": "arcade",
+   "track": "feature",
+   "size": "large",
+   "title": "Brickfall power-ups: wide paddle, slow ball, multi-ball",
+   "cap_min": 30
+  },
+  {
+   "id": "arcade-fix-dropped-taps",
+   "project": "arcade",
+   "track": "fix",
+   "size": "medium",
+   "title": "Key presses lost or doubled depending on the screen's refresh rate",
+   "cap_min": 30
+  },
+  {
+   "id": "arcade-fix-paddle-tunnel",
+   "project": "arcade",
+   "track": "fix",
+   "size": "small",
+   "title": "Brickfall: the ball goes through the paddle on the fast levels",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-epic-bills-forecast",
+   "project": "ledger",
+   "track": "epic",
+   "size": "large",
+   "title": "Bills, paid/unpaid status, account balances and a cash-flow forecast (4 milestones)",
+   "cap_min": 60
+  },
+  {
+   "id": "ledger-feature-harbour-import",
+   "project": "ledger",
+   "track": "feature",
+   "size": "large",
+   "title": "Import a third bank's CSV (preamble, debit/credit columns) and auto-detect the format",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-feature-multi-currency",
+   "project": "ledger",
+   "track": "feature",
+   "size": "large",
+   "title": "Accounts in several currencies: stored exchange rates, reports in a home currency",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-feature-split-transactions",
+   "project": "ledger",
+   "track": "feature",
+   "size": "medium",
+   "title": "Split one transaction across several categories (CLI, API, reports)",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-feature-subscriptions",
+   "project": "ledger",
+   "track": "feature",
+   "size": "medium",
+   "title": "Detect recurring monthly charges (subscriptions) with next expected date",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-fix-overlap-duplicates",
+   "project": "ledger",
+   "track": "fix",
+   "size": "small",
+   "title": "Overlapping bank exports get imported twice",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-fix-upgrade-missing-rows",
+   "project": "ledger",
+   "track": "fix",
+   "size": "medium",
+   "title": "After upgrading, the report is short: real transactions vanished from the database",
+   "cap_min": 30
+  },
+  {
+   "id": "ledger-fix-yearly-budget-cents",
+   "project": "ledger",
+   "track": "fix",
+   "size": "medium",
+   "title": "Yearly budgets don't add up to the amount entered",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-build-print-week",
+   "project": "pantry",
+   "track": "build",
+   "size": "medium",
+   "title": "A printable \"this week\" page: meal plan and shopping list by aisle",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-epic-stock",
+   "project": "pantry",
+   "track": "epic",
+   "size": "large",
+   "title": "Kitchen stock: what you have, taken off the list, used up by cooking, topped up by shopping (4 milestones)",
+   "cap_min": 60
+  },
+  {
+   "id": "pantry-feature-import-text",
+   "project": "pantry",
+   "track": "feature",
+   "size": "large",
+   "title": "Import a recipe from pasted text",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-feature-staples",
+   "project": "pantry",
+   "track": "feature",
+   "size": "medium",
+   "title": "Pantry staples: leave the things you always have off the shopping list",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-feature-undo-redo",
+   "project": "pantry",
+   "track": "feature",
+   "size": "large",
+   "title": "Undo and redo for the planner and the shopping list",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-fix-meal-order",
+   "project": "pantry",
+   "track": "fix",
+   "size": "medium",
+   "title": "Reordering meals in the planner: arrows that do nothing, meals added in the wrong place",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-fix-sunday-evening",
+   "project": "pantry",
+   "track": "fix",
+   "size": "medium",
+   "title": "Planner jumps to next week on Sunday evenings",
+   "cap_min": 30
+  },
+  {
+   "id": "pantry-fix-unit-merge",
+   "project": "pantry",
+   "track": "fix",
+   "size": "small",
+   "title": "Shopping list adds up grams and kilos into nonsense",
+   "cap_min": 30
+  }
+ ],
+ "entries": [
+  {
+   "model": "sonnet",
+   "name": "Claude Sonnet 5.5",
+   "kind": "cloud",
+   "config": "Anthropic API",
+   "params": "\u2013",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.4
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.4
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.2
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.5
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.5
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "arcade-build-orchard": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.8
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "ledger-epic-bills-forecast": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.1
+     }
+    ],
+    "ledger-feature-multi-currency": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     }
+    ],
+    "ledger-fix-upgrade-missing-rows": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-epic-stock": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.1
+     }
+    ],
+    "pantry-feature-undo-redo": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
+     }
+    ],
+    "pantry-fix-meal-order": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ]
+   },
+   "passed": 21,
+   "attempts": 21,
+   "runs": 1,
+   "rate": 1.0,
+   "lo": 0.8453561767357979,
+   "hi": 0.9999999999999999,
+   "medianMinutes": 1.4,
+   "totalMinutes": 37,
+   "minutesPerSolved": 1.8,
+   "medianToolCalls": 18,
+   "peakGb": null
+  },
+  {
+   "model": "haiku",
+   "name": "Claude Haiku 5.5",
+   "kind": "cloud",
+   "config": "Anthropic API",
+   "params": "\u2013",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.6
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.2
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.2
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.5
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.8
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     }
+    ],
+    "arcade-build-orchard": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.4
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.7
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 4.6
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     }
+    ],
+    "ledger-epic-bills-forecast": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.3,
+      "milestones": "4/4"
+     }
+    ],
+    "ledger-feature-multi-currency": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 4.6
+     }
+    ],
+    "ledger-fix-upgrade-missing-rows": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "pantry-epic-stock": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.1,
+      "milestones": "4/4"
+     }
+    ],
+    "pantry-feature-undo-redo": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.8
+     }
+    ],
+    "pantry-fix-meal-order": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ]
+   },
+   "passed": 19,
+   "attempts": 21,
+   "runs": 1,
+   "rate": 0.9047619047619048,
+   "lo": 0.7108541613925933,
+   "hi": 0.9734817912030528,
+   "medianMinutes": 2.5,
+   "totalMinutes": 50,
+   "minutesPerSolved": 2.6,
+   "medianToolCalls": 37,
+   "peakGb": null
+  },
+  {
+   "model": "qwen38splash",
+   "name": "Qwen3.8 27B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "27B dense",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 16.5
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 25.1
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.6
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 15.9
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 16.4
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.2
+     }
+    ]
+   },
+   "passed": 8,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.8,
+   "lo": 0.49015684672072335,
+   "hi": 0.9433190520193067,
+   "medianMinutes": 16.4,
+   "totalMinutes": 176,
+   "minutesPerSolved": 22.1,
+   "medianToolCalls": 82,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen38splash",
+   "name": "Qwen3.8 27B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "27B dense",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 24.9
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.4
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.7
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 19.8
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 8.2
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.4
+     }
+    ]
+   },
+   "passed": 8,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.8,
+   "lo": 0.49015684672072335,
+   "hi": 0.9433190520193067,
+   "medianMinutes": 22.4,
+   "totalMinutes": 183,
+   "minutesPerSolved": 22.9,
+   "medianToolCalls": 75,
+   "peakGb": 23.0
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.2
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 13.7
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 7.1
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.8
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 3.7
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 7.8
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.2
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.8
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ]
+   },
+   "passed": 7,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.7,
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "medianMinutes": 4.0,
+   "totalMinutes": 48,
+   "minutesPerSolved": 6.8,
+   "medianToolCalls": 90,
+   "peakGb": 23.0
+  },
+  {
+   "model": "kat",
+   "name": "KAT-Coder V2.5",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.7
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 18.5
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.0
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.6
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.2
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 28.7
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ]
+   },
+   "passed": 7,
+   "attempts": 10,
+   "runs": 1,
+   "rate": 0.7,
+   "lo": 0.39677321997956516,
+   "hi": 0.892210712513788,
+   "medianMinutes": 5.3,
+   "totalMinutes": 105,
+   "minutesPerSolved": 14.9,
+   "medianToolCalls": 75,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.9
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 11.6
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 9.7
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.2
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 9.6
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.5
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 3.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.6
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 17.1
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 6.1
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 8.2
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.6
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     }
+    ],
+    "arcade-build-orchard": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.9
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 18.6
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 19.1
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 3.6
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 15.7
+     }
+    ],
+    "ledger-epic-bills-forecast": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 25.3,
+      "milestones": "0/4"
+     }
+    ],
+    "ledger-feature-multi-currency": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.7
+     }
+    ],
+    "ledger-fix-upgrade-missing-rows": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.1
+     }
+    ],
+    "pantry-epic-stock": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 6.7,
+      "milestones": "1/4"
+     }
+    ],
+    "pantry-feature-undo-redo": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 20.1
+     }
+    ],
+    "pantry-fix-meal-order": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 8.0
+     }
+    ]
+   },
+   "passed": 16,
+   "attempts": 31,
+   "runs": 2,
+   "rate": 0.5161290322580645,
+   "lo": 0.34840118286973176,
+   "hi": 0.6803001396872117,
+   "medianMinutes": 6.1,
+   "totalMinutes": 242,
+   "minutesPerSolved": 15.1,
+   "medianToolCalls": 63,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen4",
+   "name": "Qwen4 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 llama.cpp b13023",
+   "params": "35B MoE, 3B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-build-orchard": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 45.0
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 20.4
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 18.6
+     }
+    ],
+    "ledger-epic-bills-forecast": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 58.5,
+      "milestones": "4/4"
+     }
+    ],
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 20.2
+     }
+    ],
+    "ledger-feature-multi-currency": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.1
+     }
+    ],
+    "ledger-fix-upgrade-missing-rows": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.8
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-epic-stock": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 60.0,
+      "milestones": "0/4"
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 21.7
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 22.9
+     }
+    ],
+    "pantry-feature-undo-redo": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-fix-meal-order": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.0
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 14.2
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.9
+     }
+    ]
+   },
+   "passed": 10,
+   "attempts": 21,
+   "runs": 1,
+   "rate": 0.47619047619047616,
+   "lo": 0.28343712296762946,
+   "hi": 0.6763078209973324,
+   "medianMinutes": 30.0,
+   "totalMinutes": 568,
+   "minutesPerSolved": 56.8,
+   "medianToolCalls": 68,
+   "peakGb": 24.89
+  },
+  {
+   "model": "qwen36splash",
+   "name": "Qwen3.6 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "35B MoE, 3B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "ledger-feature-harbour-import": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.3
+     }
+    ],
+    "ledger-feature-split-transactions": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 6.7
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 26.4
+     }
+    ],
+    "ledger-feature-subscriptions": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 9.1
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 7.3
+     }
+    ],
+    "ledger-fix-overlap-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.1
+     }
+    ],
+    "ledger-fix-yearly-budget-cents": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "pantry-build-print-week": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 16.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 8.9
+     }
+    ],
+    "pantry-feature-import-text": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.5
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 7.1
+     }
+    ],
+    "pantry-feature-staples": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.4
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.6
+     }
+    ],
+    "pantry-fix-sunday-evening": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-fix-unit-merge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "arcade-build-orchard": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 22.7
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 21.6
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 9.7
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 12.1
+     }
+    ],
+    "ledger-epic-bills-forecast": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 20.3,
+      "milestones": "0/4"
+     }
+    ],
+    "ledger-feature-multi-currency": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 20.3
+     }
+    ],
+    "ledger-fix-upgrade-missing-rows": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 12.8
+     }
+    ],
+    "pantry-epic-stock": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 21.4,
+      "milestones": "0/4"
+     }
+    ],
+    "pantry-feature-undo-redo": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 20.8
+     }
+    ],
+    "pantry-fix-meal-order": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.5
+     }
+    ]
+   },
+   "passed": 14,
+   "attempts": 31,
+   "runs": 2,
+   "rate": 0.45161290322580644,
+   "lo": 0.29161482836586106,
+   "hi": 0.6222812039633085,
+   "medianMinutes": 7.1,
+   "totalMinutes": 323,
+   "minutesPerSolved": 23.1,
+   "medianToolCalls": 80,
+   "peakGb": 23.0
+  },
+  {
+   "model": "qwen4",
+   "name": "Qwen4 35B-A3B",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 llama.cpp b13023",
+   "params": "35B MoE, 3B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-build-orchard": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 45.1
+     }
+    ],
+    "arcade-feature-pause": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "arcade-feature-powerups": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "arcade-fix-dropped-taps": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ],
+    "arcade-fix-paddle-tunnel": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 30.1
+     }
+    ]
+   },
+   "passed": 0,
+   "attempts": 5,
+   "runs": 1,
+   "rate": 0.0,
+   "lo": 0,
+   "hi": 0.43449149475208104,
+   "medianMinutes": 30.1,
+   "totalMinutes": 166,
+   "minutesPerSolved": 165.5,
+   "medianToolCalls": 27,
+   "peakGb": 24.8
+  }
+ ]
+}

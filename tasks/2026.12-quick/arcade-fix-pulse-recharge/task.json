@@ -1,0 +1,5 @@
+{"id": "arcade-fix-pulse-recharge", "project": "arcade", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "Drift: pulses recharge instantly after a while",
+ "setup_commit": "Drift: tidy the pulse recharge",
+ "hidden_tests": ["src/games/drift/__tests__/recharge.bench.test.ts"], "capture": null}

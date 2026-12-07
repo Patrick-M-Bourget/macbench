@@ -1,0 +1,14 @@
+# local only
+work/
+tools/opencode-*/
+__pycache__/
+*.bak*
+.DS_Store
+# the projects are their own git repos; they ship as bundles in projects/*.bundle
+projects/*/
+# raw run logs and internal notes stay private; the published results are results/*.json (export_site.py)
+results/*/
+DESIGN.md
+SPLIT-PLAN.md
+# machine-specific paths and settings (see local.example.json)
+local.json

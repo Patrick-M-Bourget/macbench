@@ -1,0 +1,4 @@
+{"id": "arcade-feature-star-shields", "project": "arcade", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "Drift: catching a star gives back a lost shield",
+ "hidden_tests": ["src/games/drift/__tests__/starShields.bench.test.ts"], "capture": null}

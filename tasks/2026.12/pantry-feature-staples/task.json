@@ -1,0 +1,13 @@
+{"id": "pantry-feature-staples", "project": "pantry", "track": "feature", "size": "medium", "cap_min": 30,
+ "title": "Pantry staples: leave the things you always have off the shopping list",
+ "hidden_tests": ["e2e/staples.bench.spec.ts"],
+ "capture": {"url": "/planner", "clock": "2026-11-25T12:00:00-05:00", "viewport": [1280, 900],
+   "steps": [
+     {"select": {"label": "Add a recipe to Mon 23 Nov", "option": "Salmon Tray Bake"}},
+     {"select": {"label": "Add a recipe to Wed 25 Nov", "option": "Classic Pancakes"}},
+     {"select": {"label": "Add a recipe to Fri 27 Nov", "option": "Greek Salad"}},
+     {"goto": "/shopping"},
+     {"click": {"role": "listitem", "hasText": "olive oil", "button": "Mark as staple"}},
+     {"click": {"role": "listitem", "hasText": "1 pinch salt", "button": "Mark as staple"}}
+   ],
+   "shots": ["shopping-with-staples"]}}

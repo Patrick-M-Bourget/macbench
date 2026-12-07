@@ -1,0 +1,5 @@
+{"id": "pantry-fix-edit-duplicates", "project": "pantry", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Changing a recipe's title makes a second copy of it",
+ "setup_commit": "Recipe form: keep the id in step with the title",
+ "hidden_tests": ["src/pages/__tests__/editRecipe.bench.test.tsx"], "capture": null}

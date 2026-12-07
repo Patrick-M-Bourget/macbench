@@ -1,0 +1,4 @@
+{"id": "pantry-feature-sort-recipes", "project": "pantry", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Recipe list: sort by name or quickest first",
+ "hidden_tests": ["src/pages/__tests__/sortRecipes.bench.test.tsx"], "capture": null}

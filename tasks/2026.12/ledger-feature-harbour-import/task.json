@@ -1,0 +1,3 @@
+{"id": "ledger-feature-harbour-import", "project": "ledger", "track": "feature", "size": "large", "cap_min": 30,
+ "title": "Import a third bank's CSV (preamble, debit/credit columns) and auto-detect the format",
+ "hidden_tests": ["tests/test_hidden_harbour_import.py"], "capture": null}

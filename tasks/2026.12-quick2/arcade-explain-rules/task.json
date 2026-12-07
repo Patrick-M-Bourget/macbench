@@ -1,0 +1,4 @@
+{"id": "arcade-explain-rules", "project": "arcade", "track": "explain", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "Answer the how-to-play page's questions about Coil, Brickfall and Drift rules",
+ "hidden_tests": ["src/__tests__/answers.bench.test.ts"], "capture": null}

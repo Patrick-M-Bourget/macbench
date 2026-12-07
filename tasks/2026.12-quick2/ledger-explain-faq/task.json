@@ -1,0 +1,4 @@
+{"id": "ledger-explain-faq", "project": "ledger", "track": "explain", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Answer support's questions about how Ledger handles payees, amounts, imports, rules and reports",
+ "hidden_tests": ["tests/test_hidden_answers.py"], "capture": null}

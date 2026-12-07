@@ -1,0 +1,4 @@
+{"id": "pantry-feature-recipe-source", "project": "pantry", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Recipes get an optional Source (a book or a web address)",
+ "hidden_tests": ["src/pages/__tests__/recipeSource.bench.test.tsx"], "capture": null}

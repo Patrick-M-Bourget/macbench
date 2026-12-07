@@ -1,0 +1,4 @@
+{"id": "arcade-feature-won-runs", "project": "arcade", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "High-score tables mark the runs that were won with a star",
+ "hidden_tests": ["src/ui/__tests__/wonRuns.bench.test.ts"], "capture": null}

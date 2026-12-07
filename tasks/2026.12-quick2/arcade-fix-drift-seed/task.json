@@ -1,0 +1,5 @@
+{"id": "arcade-fix-drift-seed", "project": "arcade", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12",
+ "title": "Drift: the same ?seed= link gives different rock fields on different machines",
+ "setup_commit": "Drift: let the far dust twinkle",
+ "hidden_tests": ["src/engine/__tests__/renderDeterminism.bench.test.ts"], "capture": null}

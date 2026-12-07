@@ -1,0 +1,5 @@
+{"id": "pantry-test-search-edge-cases", "project": "pantry", "track": "test", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Make the parked search tests pass (accents, commas)",
+ "setup_commit": "Search: tests for accents and commas (not handled yet)",
+ "hidden_tests": ["src/lib/__tests__/searchEdgeCases.bench.test.ts"], "capture": null}

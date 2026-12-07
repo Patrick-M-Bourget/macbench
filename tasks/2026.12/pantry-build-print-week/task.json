@@ -1,0 +1,18 @@
+{"id": "pantry-build-print-week", "project": "pantry", "track": "build", "size": "medium", "cap_min": 30,
+ "title": "A printable \"this week\" page: meal plan and shopping list by aisle",
+ "hidden_tests": ["e2e/print.bench.spec.ts"],
+ "capture": {"url": "/planner", "clock": "2026-11-25T12:00:00-05:00", "viewport": [1280, 1000],
+   "steps": [
+     {"select": {"label": "Add a recipe to Mon 23 Nov", "option": "Spaghetti Bolognese"}},
+     {"select": {"label": "Add a recipe to Tue 24 Nov", "option": "Greek Salad"}},
+     {"select": {"label": "Add a recipe to Wed 25 Nov", "option": "Shakshuka"}},
+     {"select": {"label": "Add a recipe to Thu 26 Nov", "option": "Chicken Tikka Masala"}},
+     {"select": {"label": "Add a recipe to Sat 28 Nov", "option": "Classic Pancakes"}},
+     {"select": {"label": "Add a recipe to Sun 29 Nov", "option": "Salmon Tray Bake"}},
+     {"click": {"role": "link", "name": "Print this week"}},
+     {"shot": "print-screen"},
+     {"emulateMedia": "print"},
+     {"shot": "print-paper"},
+     {"pdf": "print-paper"}
+   ],
+   "shots": ["print-screen", "print-paper"]}}

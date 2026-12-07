@@ -1,0 +1,5 @@
+{"id": "pantry-fix-aisle-order", "project": "pantry", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Shopping list puts tinned tomatoes and coconut milk in the wrong aisle",
+ "setup_commit": "Aisles: list the keywords in store order",
+ "hidden_tests": ["src/lib/__tests__/aisles.bench.test.ts"], "capture": null}

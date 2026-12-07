@@ -1,0 +1,4 @@
+{"id": "pantry-fix-unit-merge", "project": "pantry", "track": "fix", "size": "small", "cap_min": 30,
+ "title": "Shopping list adds up grams and kilos into nonsense",
+ "setup_commit": "Shopping list: show mixed-unit totals in the biggest unit that fits",
+ "hidden_tests": ["src/lib/__tests__/merge.bench.test.ts"], "capture": null}

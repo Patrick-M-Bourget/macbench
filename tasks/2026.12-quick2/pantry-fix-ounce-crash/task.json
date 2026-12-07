@@ -1,0 +1,5 @@
+{"id": "pantry-fix-ounce-crash", "project": "pantry", "track": "fix", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "Shopping list page goes blank: \"Cannot convert oz to cup\"",
+ "setup_commit": "Units: an ounce of milk is a fluid ounce",
+ "hidden_tests": ["src/lib/__tests__/fluidOunces.bench.test.tsx"], "capture": null}

@@ -1,0 +1,4 @@
+{"id": "ledger-fix-overlap-duplicates", "project": "ledger", "track": "fix", "size": "small", "cap_min": 30,
+ "title": "Overlapping bank exports get imported twice",
+ "setup_commit": "Simplify import fingerprints",
+ "hidden_tests": ["tests/test_hidden_overlap_imports.py"], "capture": null}

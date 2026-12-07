@@ -1,0 +1,4 @@
+{"id": "ledger-feature-api-amount-filter", "project": "ledger", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "API: filter transactions by amount, like the CLI's --min/--max",
+ "hidden_tests": ["tests/test_hidden_api_amount_filter.py"], "capture": null}

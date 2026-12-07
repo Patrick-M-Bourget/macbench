@@ -1,0 +1,4 @@
+{"id": "ledger-feature-rule-test", "project": "ledger", "track": "feature", "size": "small", "cap_min": 10,
+ "base": "set-2026.12-b",
+ "title": "A dry-run command that shows which rule would categorise a description",
+ "hidden_tests": ["tests/test_hidden_rule_test.py"], "capture": null}

@@ -1,0 +1,3 @@
+{"id": "ledger-feature-subscriptions", "project": "ledger", "track": "feature", "size": "medium", "cap_min": 30,
+ "title": "Detect recurring monthly charges (subscriptions) with next expected date",
+ "hidden_tests": ["tests/test_hidden_subscriptions.py"], "capture": null}

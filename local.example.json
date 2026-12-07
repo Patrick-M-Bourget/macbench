@@ -1,0 +1,16 @@
+{
+ "_about": "Copy to local.json (not committed) and edit. Every env value can also be set as an environment variable, which wins. All optional.",
+ "env": {
+  "MACBENCH_MODELS": "~/models",
+  "MACBENCH_NODE_BIN": "/path/to/node/bin",
+  "MACBENCH_LLAMA_SERVER": "llama-server",
+  "MACBENCH_SPLASH": "splash",
+  "MACBENCH_API_KEY_FILE": "",
+  "MACBENCH_HERMES_PROFILE": "bench",
+  "MACBENCH_PRIVATE": "",
+  "MACBENCH_HOOKS": ""
+ },
+ "models": {
+  "qwen4": {"gguf": "/full/path/to/Qwen4-35B-A3B-UD-Q4_K_M-00001-of-00002.gguf", "binary": "/path/to/llama-b13023/llama-server"}
+ }
+}

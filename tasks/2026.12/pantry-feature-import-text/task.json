@@ -1,0 +1,12 @@
+{"id": "pantry-feature-import-text", "project": "pantry", "track": "feature", "size": "large", "cap_min": 30,
+ "title": "Import a recipe from pasted text",
+ "hidden_tests": ["src/lib/__tests__/importText.bench.test.ts", "e2e/import.bench.spec.ts"],
+ "capture": {"url": "/recipes/new", "clock": "2026-11-25T12:00:00-05:00", "viewport": [1280, 1000],
+   "steps": [
+     {"click": {"role": "button", "name": "Import from text"}},
+     {"fill": {"label": "Recipe text", "text": "# Lemony Chickpea Pasta\nServes 3\n\nIngredients:\n- 250g penne\n- 1 1/2 cups cooked chickpeas\n- 2 Tbsp olive oil\n- 3 cloves garlic, sliced\n- ½ tsp chili flakes\n- 1 lemon\n- salt and pepper\n\nMethod\n1. Cook the pasta.\n2. Fry the garlic and chili in the oil, add the chickpeas.\n3. Toss with the pasta and lemon."}},
+     {"shot": "import-panel"},
+     {"click": {"role": "button", "name": "Fill in form"}},
+     {"shot": "form-filled"}
+   ],
+   "shots": ["import-panel", "form-filled"]}}
