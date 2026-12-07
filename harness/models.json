@@ -261,6 +261,37 @@
     "1"
    ],
    "llama_cpp": "b13023 (any build with the minicpm5_moe architecture)"
+  },
+  "flint3": {
+   "id": "flint-v1.1-UD-Q3_K_XL",
+   "provider": "llamabench",
+   "file": "flint-v1.1-UD-Q3_K_XL.gguf",
+   "source": "hf:unsloth/flint-v1.1-GGUF@3a53d35c54c9cc25c24d535df4d262e10ab04b33",
+   "bytes": 18544260864,
+   "sha256": "33a03fc567d6eacfa94445c7f2b6cdd6f08c982e5a653b494b9f72b0647381a3",
+   "quant": "UD-Q3_K_XL (Unsloth dynamic; the 3-bit build Unsloth suggests for 24 GB machines)",
+   "arch": "MoE 39.8B, 2.5B active; Recursive's coding-agent model (RecursiveSI/flint-v1.1), released 2026-12-01",
+   "sampling": "temp 1.0, top-p 0.95, top-k 20, min-p 0 (Recursive's recommended settings); reasoning on, chat template bundled with the GGUF",
+   "sampling_source": "https://huggingface.co/RecursiveSI/flint-v1.1 and https://unsloth.ai/docs/models/flint",
+   "server": [
+    "--ctx-size",
+    "81920",
+    "--temp",
+    "1.0",
+    "--top-p",
+    "0.95",
+    "--top-k",
+    "20",
+    "--min-p",
+    "0.0",
+    "--cache-ram",
+    "1024",
+    "--ctx-checkpoints",
+    "8",
+    "--parallel",
+    "1"
+   ],
+   "llama_cpp": "b13023 (any build with the flint architecture)"
   }
  }
 }

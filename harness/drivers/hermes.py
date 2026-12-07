@@ -36,10 +36,22 @@ def db(sql, args=()):
 
 
 def hermes_python():
-    """The interpreter the `hermes` launcher execs (it carries Hermes' dependencies)."""
+    """The interpreter Hermes runs on (it carries Hermes' dependencies; hermes_cancel.py needs them and Python 3.10+):
+    MACBENCH_HERMES_PYTHON, else found by following the `hermes` launcher's `exec` lines (installs nest a launcher or two)."""
+    if cfg("MACBENCH_HERMES_PYTHON"):
+        return cfg("MACBENCH_HERMES_PYTHON")
     exe = shutil.which("hermes")
-    mm = re.search(r"exec (\S+python3\S*) ", pathlib.Path(exe).read_text()[:400]) if exe else None
-    return mm.group(1) if mm else "python3"
+    for _ in range(3):
+        if not exe:
+            break
+        with contextlib.suppress(OSError, UnicodeDecodeError):
+            mm = re.search(r"exec (\S+)", pathlib.Path(exe).read_text()[:600])
+            if not mm:
+                break
+            exe = mm.group(1)
+            if re.search(r"python3[\d.]*$", exe):
+                return exe
+    raise RuntimeError("can't find the Python that Hermes runs on; set MACBENCH_HERMES_PYTHON")
 
 
 def live_turns():
