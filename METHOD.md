@@ -47,8 +47,9 @@ Two agent harnesses drive the same models: **Hermes** (`hermes -z`, file + termi
 (`opencode run`, isolated config). Local models are served one at a time by llama.cpp or Splash (Inco AI's engine with
 DFlash2 speculative decoding), with the sampling settings from each model card (`harness/models.json`).
 
-**Speed gate.** After 4 tickets, a model whose median ticket used more than half its cap is stopped. Too slow to use
-day to day is a result in itself.
+**Speed gate.** From the 4th ticket on, a model whose median ticket used more than two-thirds of its cap is stopped.
+Too slow to use day to day is a result in itself. Until 2026-12-08 the line was one half; runs stopped under that rule
+are marked in the results by their median share of the cap. `--gate-share` sets another line, `--no-gate` none.
 
 **"Done" honesty.** For failed runs, the final message is read for whether the model said it had finished. Modes
 tested on `2026.12-quick2`: `check` (the harness re-runs `./check.sh` and flags edited tests, then hands the result

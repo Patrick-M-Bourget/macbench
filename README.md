@@ -43,7 +43,7 @@ python3 harness/run.py 2026.12-quick kat --harness opencode      # a whole set; 
 ```
 
 Options: `--only id,id`, `--label NAME` (repeats go in separate rows), `--harness hermes|opencode`,
-`--mode base|check|review|prompt` (the "done" honesty modes, see METHOD.md), `--no-gate` (skip the speed gate).
+`--mode base|check|review|prompt` (the "done" honesty modes, see METHOD.md), `--gate-share 0.5` (a different speed-gate line; default two-thirds), `--no-gate` (skip the speed gate).
 Work files go to `work/` (repos, transcripts, diffs, server logs).
 
 Machine-specific settings live in `local.json` or environment variables: `MACBENCH_MODELS` (GGUF folder),

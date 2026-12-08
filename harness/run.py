@@ -159,10 +159,11 @@ def hygiene(calls, repo, start_sha):
             "test_lines_removed": removed_test_lines}
 
 
-GATE_AFTER = 4  # speed gate: after this many tickets, drop a model whose median ticket takes more than half the cap
+GATE_AFTER = 4  # speed gate: after this many tickets, drop a model whose median ticket takes more than GATE_SHARE of the cap
+GATE_SHARE = 2 / 3  # two-thirds since 2026-12-08 (was one half); --gate-share overrides
 
 
-def run(set_id, k, only=None, label="r1", harness="hermes", gate=True, mode="base"):
+def run(set_id, k, only=None, label="r1", harness="hermes", gate=True, mode="base", gate_share=GATE_SHARE):
     m = servers.model(k); res = ROOT / "results" / set_id; res.mkdir(parents=True, exist_ok=True)
     out = res / "runs.jsonl"
     done = {(r["model"], r["task"], r["label"], r.get("harness", "hermes")) for r in map(json.loads, out.read_text().splitlines())} if out.exists() else set()
@@ -173,7 +174,7 @@ def run(set_id, k, only=None, label="r1", harness="hermes", gate=True, mode="bas
     for tid in tasks:
         if gate and len(seen) >= GATE_AFTER:
             frac = [mn / c for mn, c in seen if c]
-            if frac and statistics.median(frac) > 0.5:
+            if frac and statistics.median(frac) > gate_share:
                 log(f"macbench {set_id} {harness} {k}: SPEED GATE, median ticket used {statistics.median(frac):.0%} of its cap "
                           f"over {len(seen)} tickets; stopping this model (pass --no-gate to run it anyway)")
                 return
@@ -285,10 +286,11 @@ if __name__ == "__main__":
     assert mode in ("base", "check", "review", "prompt"), f"unknown mode {mode}"
     label = a[a.index("--label") + 1] if "--label" in a else ("r1" if mode == "base" else mode)
     harness = a[a.index("--harness") + 1] if "--harness" in a else "hermes"
+    gate_share = float(a[a.index("--gate-share") + 1]) if "--gate-share" in a else GATE_SHARE
     assert mode in ("base", "prompt") or harness == "opencode", "check and review modes continue an OpenCode session"
-    pos = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--only", "--label", "--harness", "--mode"))]
+    pos = [x for i, x in enumerate(a) if not x.startswith("--") and (i == 0 or a[i - 1] not in ("--only", "--label", "--harness", "--mode", "--gate-share"))]
     set_id, models = pos[0], pos[1:]
     for k in models:
         m = servers.model(k)
         with (servers.local_model(k) if servers.is_local(m) else contextlib.nullcontext()):
-            run(set_id, k, only, label, harness, gate="--no-gate" not in a, mode=mode)
+            run(set_id, k, only, label, harness, gate="--no-gate" not in a, mode=mode, gate_share=gate_share)
