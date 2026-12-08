@@ -375,6 +375,56 @@
    "peakGb": 20.46
   },
   {
+   "model": "gemma4",
+   "name": "Gemma 4 26B-A4B",
+   "kind": "local",
+   "config": "UD-Q4_K_XL \u00b7 llama.cpp b13023",
+   "params": "26B MoE, 4B active",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 9.4
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 8.5
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.0
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.2
+     }
+    ]
+   },
+   "passed": 4,
+   "attempts": 4,
+   "runs": 1,
+   "rate": 1.0,
+   "lo": 0.5100999795960008,
+   "hi": 1,
+   "medianMinutes": 8.9,
+   "totalMinutes": 31,
+   "minutesPerSolved": 7.8,
+   "medianToolCalls": 21,
+   "peakGb": 20.0
+  },
+  {
    "model": "flint",
    "name": "Flint v1.1",
    "kind": "local",
@@ -430,7 +480,7 @@
    "kind": "local",
    "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
    "params": "~26B MoE",
-   "harness": "OpenCode",
+   "harness": "Hermes Agent",
    "mode": "base",
    "results": {
     "arcade-feature-star-shields": [
@@ -438,6 +488,16 @@
       "pass": true,
       "capped": false,
       "minutes": 0.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
      }
     ],
     "arcade-fix-fruit-on-snake": [
@@ -445,9 +505,29 @@
       "pass": true,
       "capped": false,
       "minutes": 1.2
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
      }
     ],
     "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     },
      {
       "pass": true,
       "capped": false,
@@ -458,52 +538,132 @@
      {
       "pass": true,
       "capped": false,
+      "minutes": 0.9
+     },
+     {
+      "pass": true,
+      "capped": false,
       "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
      }
     ],
     "ledger-feature-api-amount-filter": [
      {
       "pass": true,
       "capped": false,
-      "minutes": 1.3
+      "minutes": 1.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
      }
     ],
     "ledger-feature-rule-test": [
      {
       "pass": true,
       "capped": false,
-      "minutes": 1.3
+      "minutes": 1.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
      }
     ],
     "ledger-fix-long-trend": [
      {
       "pass": true,
       "capped": false,
-      "minutes": 1.1
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
      }
     ],
     "ledger-fix-rename-count": [
      {
       "pass": true,
       "capped": false,
+      "minutes": 0.8
+     },
+     {
+      "pass": true,
+      "capped": false,
       "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
      }
     ],
     "ledger-refactor-tables": [
      {
       "pass": true,
       "capped": false,
-      "minutes": 1.6
+      "minutes": 1.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
      }
     ],
     "ledger-test-money-formats": [
      {
       "pass": true,
       "capped": false,
-      "minutes": 2.3
+      "minutes": 2.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
      }
     ],
     "pantry-feature-hide-ticked": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     },
      {
       "pass": true,
       "capped": false,
@@ -514,141 +674,17 @@
      {
       "pass": true,
       "capped": false,
-      "minutes": 1.3
-     }
-    ],
-    "pantry-fix-aisle-order": [
-     {
-      "pass": false,
-      "capped": false,
-      "minutes": 1.4
-     }
-    ],
-    "pantry-fix-edit-duplicates": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 1.3
-     }
-    ],
-    "pantry-refactor-format-module": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.9
-     }
-    ],
-    "pantry-test-search-edge-cases": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.7
-     }
-    ]
-   },
-   "passed": 15,
-   "attempts": 16,
-   "runs": 1,
-   "rate": 0.9375,
-   "lo": 0.7167073163197013,
-   "hi": 0.9888809426916687,
-   "medianMinutes": 1.2,
-   "totalMinutes": 20,
-   "minutesPerSolved": 1.3,
-   "medianToolCalls": 11,
-   "peakGb": 23.0
-  },
-  {
-   "model": "inkling",
-   "name": "Inkling 2 Mini",
-   "kind": "local",
-   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
-   "params": "~26B MoE",
-   "harness": "Hermes Agent",
-   "mode": "base",
-   "results": {
-    "arcade-feature-star-shields": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.9
-     }
-    ],
-    "arcade-fix-fruit-on-snake": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 1.2
-     }
-    ],
-    "arcade-fix-pulse-recharge": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.7
-     }
-    ],
-    "arcade-refactor-math-module": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.9
-     }
-    ],
-    "ledger-feature-api-amount-filter": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 1.4
-     }
-    ],
-    "ledger-feature-rule-test": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 1.4
-     }
-    ],
-    "ledger-fix-long-trend": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.7
-     }
-    ],
-    "ledger-fix-rename-count": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 0.8
-     }
-    ],
-    "ledger-refactor-tables": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 1.4
-     }
-    ],
-    "ledger-test-money-formats": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 2.1
-     }
-    ],
-    "pantry-feature-hide-ticked": [
-     {
-      "pass": true,
-      "capped": false,
-      "minutes": 2.1
-     }
-    ],
-    "pantry-feature-sort-recipes": [
-     {
-      "pass": true,
-      "capped": false,
       "minutes": 1.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.1
      }
     ],
     "pantry-fix-aisle-order": [
@@ -656,6 +692,16 @@
       "pass": false,
       "capped": false,
       "minutes": 2.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.9
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.4
      }
     ],
     "pantry-fix-edit-duplicates": [
@@ -663,9 +709,29 @@
       "pass": true,
       "capped": false,
       "minutes": 1.2
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
      }
     ],
     "pantry-refactor-format-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     },
      {
       "pass": true,
       "capped": false,
@@ -677,19 +743,323 @@
       "pass": true,
       "capped": false,
       "minutes": 0.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
      }
     ]
    },
-   "passed": 15,
-   "attempts": 16,
-   "runs": 1,
-   "rate": 0.9375,
-   "lo": 0.7167073163197013,
-   "hi": 0.9888809426916687,
+   "passed": 46,
+   "attempts": 48,
+   "runs": 3,
+   "rate": 0.9583333333333334,
+   "lo": 0.8602408885222853,
+   "hi": 0.9884983479210344,
    "medianMinutes": 1.2,
-   "totalMinutes": 20,
+   "totalMinutes": 64,
    "minutesPerSolved": 1.4,
    "medianToolCalls": 14,
+   "peakGb": 23.0
+  },
+  {
+   "model": "inkling",
+   "name": "Inkling 2 Mini",
+   "kind": "local",
+   "config": "Q4_K_M \u00b7 Splash 1.7.6 (DFlash2 speculative decoding)",
+   "params": "~26B MoE",
+   "harness": "OpenCode",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "ledger-feature-api-amount-filter": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.2
+     }
+    ],
+    "ledger-feature-rule-test": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.4
+     }
+    ],
+    "ledger-fix-long-trend": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.8
+     }
+    ],
+    "ledger-fix-rename-count": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.5
+     }
+    ],
+    "ledger-refactor-tables": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     }
+    ],
+    "ledger-test-money-formats": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     }
+    ],
+    "pantry-feature-hide-ticked": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.4
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.8
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.0
+     }
+    ],
+    "pantry-feature-sort-recipes": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.5
+     }
+    ],
+    "pantry-fix-aisle-order": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.4
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.6
+     },
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 1.7
+     }
+    ],
+    "pantry-fix-edit-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.3
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.1
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     }
+    ],
+    "pantry-refactor-format-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 1.0
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.9
+     }
+    ],
+    "pantry-test-search-edge-cases": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.7
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.6
+     },
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 0.5
+     }
+    ]
+   },
+   "passed": 45,
+   "attempts": 48,
+   "runs": 3,
+   "rate": 0.9375,
+   "lo": 0.8316430233725778,
+   "hi": 0.9785171568687727,
+   "medianMinutes": 1.1,
+   "totalMinutes": 59,
+   "minutesPerSolved": 1.3,
+   "medianToolCalls": 11,
    "peakGb": 23.0
   },
   {
@@ -2265,6 +2635,140 @@
    "minutesPerSolved": 7.5,
    "medianToolCalls": 14,
    "peakGb": 24.87
+  },
+  {
+   "model": "gemma4",
+   "name": "Gemma 4 26B-A4B",
+   "kind": "local",
+   "config": "UD-Q4_K_XL \u00b7 llama.cpp b13023",
+   "params": "26B MoE, 4B active",
+   "harness": "Hermes Agent",
+   "mode": "base",
+   "results": {
+    "arcade-feature-star-shields": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.1
+     }
+    ],
+    "arcade-fix-fruit-on-snake": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 5.5
+     }
+    ],
+    "arcade-fix-pulse-recharge": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.4
+     }
+    ],
+    "arcade-refactor-math-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.9
+     }
+    ],
+    "ledger-feature-api-amount-filter": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.5
+     }
+    ],
+    "ledger-feature-rule-test": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "ledger-fix-long-trend": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.7
+     }
+    ],
+    "ledger-fix-rename-count": [
+     {
+      "pass": true,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "ledger-refactor-tables": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 7.5
+     }
+    ],
+    "ledger-test-money-formats": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 4.5
+     }
+    ],
+    "pantry-feature-hide-ticked": [
+     {
+      "pass": false,
+      "capped": true,
+      "minutes": 10.1
+     }
+    ],
+    "pantry-feature-sort-recipes": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 6.4
+     }
+    ],
+    "pantry-fix-aisle-order": [
+     {
+      "pass": false,
+      "capped": false,
+      "minutes": 5.1
+     }
+    ],
+    "pantry-fix-edit-duplicates": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 7.2
+     }
+    ],
+    "pantry-refactor-format-module": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 3.0
+     }
+    ],
+    "pantry-test-search-edge-cases": [
+     {
+      "pass": true,
+      "capped": false,
+      "minutes": 2.9
+     }
+    ]
+   },
+   "passed": 12,
+   "attempts": 16,
+   "runs": 1,
+   "rate": 0.75,
+   "lo": 0.5050123107060135,
+   "hi": 0.8981809801576265,
+   "medianMinutes": 5.3,
+   "totalMinutes": 93,
+   "minutesPerSolved": 7.7,
+   "medianToolCalls": 15,
+   "peakGb": 21.0
   },
   {
    "model": "flint3",

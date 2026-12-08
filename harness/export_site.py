@@ -20,6 +20,7 @@ MODELS = {  # key -> public description
     "flint": {"name": "Flint v1.1", "kind": "local", "config": "Q4_K_XL · llama.cpp b13023", "params": "39.8B MoE, 2.5B active"},
     "flint3": {"name": "Flint v1.1, 3-bit", "kind": "local", "config": "Q3_K_XL · llama.cpp b13023", "params": "39.8B MoE, 2.5B active"},
     "inkling": {"name": "Inkling 2 Mini", "kind": "local", "config": "Q4_K_M · Splash 1.7.6 (DFlash2 speculative decoding)", "params": "~26B MoE"},
+    "gemma4": {"name": "Gemma 4 26B-A4B", "kind": "local", "config": "UD-Q4_K_XL · llama.cpp b13023", "params": "26B MoE, 4B active"},
     "minicpm5": {"name": "MiniCPM5 15B-A2.5B", "kind": "local", "config": "Q4_K_M · llama.cpp b13023", "params": "15B MoE, 2.5B active"},
     "kat": {"name": "KAT-Coder V2.5", "kind": "local", "config": "Q4_K_M · Splash 1.7.6", "params": "35B MoE, 3B active"},
 }

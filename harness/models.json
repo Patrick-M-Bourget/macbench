@@ -307,6 +307,37 @@
     "--reasoning-effort",
     "medium"
    ]
+  },
+  "gemma4": {
+   "id": "gemma-4-26B-A4B-it-UD-Q4_K_XL",
+   "provider": "llamabench",
+   "file": "gemma-4-26B-A4B-it-UD-Q4_K_XL.gguf",
+   "source": "hf:unsloth/gemma-4-26B-A4B-it-GGUF",
+   "bytes": 17010980576,
+   "sha256": "ef728c8e0c337fd1067b947af006e38a9ef2419e56feced4fd29b4bf0636e30c",
+   "quant": "UD-Q4_K_XL (Unsloth dynamic)",
+   "arch": "MoE 26B, 4B active; Google's Gemma 4",
+   "sampling": "temp 1.0, top-p 0.95, top-k 64, min-p 0 (Google's model card, Best Practices); thinking on via the GGUF's chat template; MTP draft head not used",
+   "sampling_source": "https://huggingface.co/unsloth/gemma-4-26B-A4B-it-GGUF",
+   "server": [
+    "--ctx-size",
+    "81920",
+    "--temp",
+    "1.0",
+    "--top-p",
+    "0.95",
+    "--top-k",
+    "64",
+    "--min-p",
+    "0.0",
+    "--cache-ram",
+    "1024",
+    "--ctx-checkpoints",
+    "8",
+    "--parallel",
+    "1"
+   ],
+   "llama_cpp": "b13023 or later"
   }
  }
 }
